@@ -10,7 +10,10 @@ keep it simple.
   `.github/workflows/publish.yml` on every push to main.
 - Design: serif body (Source Serif 4), light and dark theme
   (`styles.scss`, `styles-dark.scss`), narrow text column, phone-first.
-  No tracking, no cookies, no analytics, no JavaScript frameworks.
+  No cookies, no JavaScript frameworks. One exception the owner asked for
+  (2026-11-23): GoatCounter visit counter (`analytics.html`, included via
+  `_quarto.yml`), cookieless, stats visible only to the owner at
+  noamschank.goatcounter.com. No other tracking.
 - Notes in `notes/*.qmd` appear automatically on the Notizen page, newest
   first, with an RSS feed. Template: `notes/_template.md`.
 - Languages: German at the root, French in `fr/`, English in `en/` (pages: index,

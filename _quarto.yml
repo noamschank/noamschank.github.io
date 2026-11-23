@@ -50,4 +50,6 @@ format:
       dark: [cosmo, styles-dark.scss]
     toc: false
     lang: de
-    include-after-body: lang.html
+    include-after-body:
+      - lang.html
+      - analytics.html
