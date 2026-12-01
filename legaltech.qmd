@@ -1,0 +1,13 @@
+---
+title: "Legal Tech"
+---
+
+### Claude Connector für Anki
+
+Ein Add-on für Anki, mit dem man seine Karteikarten mit Claude lernen kann, auch im Sprachchat auf dem Handy. Claude liest die Vorderseite vor, wartet auf die Antwort, nennt die Rückseite und bewertet die Karte so, wie man es sagt.
+
+Voraussetzungen: Anki auf dem Computer (ab Version 23.10), die kostenlose App Tailscale und ein Claude-Abo mit eigenen Konnektoren.
+
+- [Herunterladen](https://github.com/noamschank/anki-mcp/releases/latest) (Datei `claude_connector.ankiaddon`)
+- [Anleitung](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md) (Englisch)
+- [Quellcode auf GitHub](https://github.com/noamschank/anki-mcp)

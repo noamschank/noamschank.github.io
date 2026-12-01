@@ -17,7 +17,7 @@ keep it simple.
 - Notes in `notes/*.qmd` appear automatically on the Notizen page, newest
   first, with an RSS feed. Template: `notes/_template.md`.
 - Languages: German at the root, French in `fr/`, English in `en/` (pages: index,
-  cv, publications, teaching). Notizen and Stellungnahmen are German only.
+  cv, publications, teaching, legaltech). Notizen and Stellungnahmen are German only.
   `lang.html` (tiny script) relabels the navbar and points DE/FR/EN to the
   same page in the other language; without JS the site works in German.
   Keep the three language versions of a page in step when editing.

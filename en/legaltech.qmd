@@ -1,0 +1,14 @@
+---
+title: "Legal Tech"
+lang: en
+---
+
+### Claude Connector for Anki
+
+An Anki add-on for studying your flashcards with Claude, including in voice chat on your phone. Claude reads you the front, waits for your answer, tells you the back and rates the card the way you say.
+
+Requirements: Anki on a computer (version 23.10 or newer), the free Tailscale app and a Claude plan with custom connectors.
+
+- [Download](https://github.com/noamschank/anki-mcp/releases/latest) (file `claude_connector.ankiaddon`)
+- [Guide](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md)
+- [Source code on GitHub](https://github.com/noamschank/anki-mcp)

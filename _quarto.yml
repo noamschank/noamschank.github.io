@@ -29,6 +29,8 @@ website:
         text: Publikationen
       - href: teaching.qmd
         text: Lehre
+      - href: legaltech.qmd
+        text: Legal Tech
       # - href: notes/index.qmd
       #   text: Notizen
       # - href: stellungnahmen.qmd
