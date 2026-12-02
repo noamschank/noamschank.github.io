@@ -9,6 +9,9 @@ An Anki add-on for studying your flashcards with Claude, including in voice chat
 
 Requirements: Anki 23.10 or newer (tested on Mac; Windows and Linux experimental, feedback welcome), the free Tailscale app and a Claude plan with custom connectors.
 
+There is also a cloud version that works while your computer is off: it runs on a small server at Fly.io (about $1–2 a month) and syncs through AnkiWeb. Setting it up takes a few commands in the terminal, once.
+
 - [Download](https://github.com/noamschank/anki-mcp/releases/latest) (file `claude_connector.ankiaddon`)
 - [Guide](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md)
 - [Source code on GitHub](https://github.com/noamschank/anki-mcp)
+- [Guide for the cloud version](https://github.com/noamschank/anki-mcp/blob/main/cloud/README.md)

@@ -8,6 +8,9 @@ Ein Add-on für Anki, mit dem man seine Karteikarten mit Claude lernen kann, auc
 
 Voraussetzungen: Anki ab Version 23.10 (auf dem Mac getestet; Windows und Linux experimentell, Rückmeldungen willkommen), die kostenlose App Tailscale und ein Claude-Abo mit eigenen Konnektoren.
 
+Alternativ gibt es eine Cloud-Version, bei der der Computer nicht eingeschaltet sein muss: Sie läuft auf einem kleinen Server bei Fly.io (etwa 1–2 Dollar im Monat) und synchronisiert über AnkiWeb. Die Einrichtung erfolgt einmalig über die Kommandozeile.
+
 - [Herunterladen](https://github.com/noamschank/anki-mcp/releases/latest) (Datei `claude_connector.ankiaddon`)
 - [Anleitung](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md) (Englisch)
 - [Quellcode auf GitHub](https://github.com/noamschank/anki-mcp)
+- [Anleitung Cloud-Version](https://github.com/noamschank/anki-mcp/blob/main/cloud/README.md) (Englisch)
