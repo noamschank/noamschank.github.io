@@ -7,7 +7,7 @@ lang: fr
 
 Un module complémentaire pour Anki qui permet de réviser ses fiches avec Claude, y compris en conversation vocale sur le téléphone. Claude lit le recto, attend la réponse, donne le verso et évalue la fiche comme on le lui dit.
 
-Prérequis : Anki sur un Mac (version 23.10 ou plus récente ; Windows et Linux pas encore testés), l’application gratuite Tailscale et un abonnement Claude avec connecteurs personnalisés.
+Prérequis : Anki (version 23.10 ou plus récente ; testé sur Mac ; Windows et Linux expérimentaux, retours bienvenus), l’application gratuite Tailscale et un abonnement Claude avec connecteurs personnalisés.
 
 - [Télécharger](https://github.com/noamschank/anki-mcp/releases/latest) (fichier `claude_connector.ankiaddon`)
 - [Mode d’emploi](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md) (en anglais)
