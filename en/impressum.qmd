@@ -14,7 +14,7 @@ Email: [schank.noam@gmail.com](mailto:schank.noam@gmail.com)
 
 **Controller.** I'm responsible for any processing of personal data on this website (contact above).
 
-**Hosting.** The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, your IP address is sent to GitHub for technical reasons, and GitHub logs it, among other things to defend against attacks. This means data goes to the USA. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
+**Hosting.** The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, your IP address is sent to GitHub for technical reasons, and GitHub logs it, among other things to defend against attacks. This means data goes to the USA. GitHub is certified under the Swiss-U.S. Data Privacy Framework, which the Federal Council recognises as providing adequate protection. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
 
 **Visitor statistics.** To see which pages people read, I use [GoatCounter](https://www.goatcounter.com/privacy), run by Martin Tournoij (Ireland), with servers at Hetzner in Germany and Finland. GoatCounter counts page views, grouped by page, referring site, browser, operating system, country, language and screen width. Your IP address is only used to work out the country and to avoid counting a visit twice. It isn't stored. GoatCounter sets no cookies. Only I can see the statistics.
 

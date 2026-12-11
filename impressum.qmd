@@ -13,7 +13,7 @@ E-Mail: [schank.noam@gmail.com](mailto:schank.noam@gmail.com)
 
 **Verantwortlich** für die Bearbeitung von Personendaten auf dieser Website bin ich (Kontakt oben).
 
-**Hosting.** Die Website liegt auf GitHub Pages (GitHub, Inc., USA). Wer eine Seite aufruft, übermittelt GitHub technisch bedingt seine IP-Adresse; GitHub protokolliert sie, unter anderem zur Abwehr von Angriffen. Die Daten gelangen damit in die USA. Näheres regelt die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+**Hosting.** Die Website liegt auf GitHub Pages (GitHub, Inc., USA). Wer eine Seite aufruft, übermittelt GitHub technisch bedingt seine IP-Adresse; GitHub protokolliert sie, unter anderem zur Abwehr von Angriffen. Die Daten gelangen damit in die USA. GitHub ist nach dem Swiss-U.S. Data Privacy Framework zertifiziert, das der Bundesrat als angemessenen Datenschutz anerkennt. Näheres regelt die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
 **Besucherstatistik.** Um zu sehen, welche Seiten gelesen werden, nutze ich [GoatCounter](https://www.goatcounter.com/privacy), betrieben von Martin Tournoij (Irland), mit Servern bei Hetzner in Deutschland und Finnland. GoatCounter zählt Seitenaufrufe, zusammengefasst nach Seite, verweisender Seite, Browser, Betriebssystem, Land, Sprache und Bildschirmbreite. Die IP-Adresse dient nur dazu, das Land zu bestimmen und wiederholte Aufrufe nicht doppelt zu zählen. Sie wird nicht gespeichert. GoatCounter setzt keine Cookies. Die Statistik sehe nur ich.
 
