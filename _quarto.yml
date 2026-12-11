@@ -11,6 +11,7 @@ project:
   resources:
     - materialien/
     - CNAME
+    - fonts/
 
 website:
   title: "Noam Schank"
@@ -43,7 +44,10 @@ website:
       - href: en/index.qmd
         text: EN
   page-footer:
-    center: "© 2026 Noam Schank"
+    center:
+      - text: "© 2026 Noam Schank"
+      - text: "Impressum & Datenschutz"
+        href: impressum.qmd
 
 format:
   html:

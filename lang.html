@@ -1,22 +1,30 @@
 <script>
 /* Language switch for the DE/FR/EN pages. Without JavaScript the site still works in German. */
-(function () {
-  var about = document.querySelector('.navbar a.nav-link[href$="index.html"]');
+function langSwitch() {
+  /* Quarto shortens ".../index.html" links to ".../" once the page has loaded and keeps
+     the full link in data-original-href, so read that first. */
+  function full(a) {
+    var o = a.getAttribute('data-original-href');
+    return o ? new URL(o, location.href).href : a.href;
+  }
+  var about = Array.prototype.find.call(document.querySelectorAll('.navbar a.nav-link'),
+    function (a) { return /index\.html$/.test(full(a)); });
   if (!about) return;
-  var root = new URL('.', about.href).href;
+  var root = new URL('.', full(about)).href;
   var rel = location.href.split('#')[0].split('?')[0];
   if (rel.indexOf(root) !== 0) return;
   rel = rel.slice(root.length);
   var lang = 'de', m = rel.match(/^(fr|en)\/(.*)$/);
   if (m) { lang = m[1]; rel = m[2]; }
   if (rel === '') rel = 'index.html';
-  var core = ['index.html', 'cv.html', 'publications.html', 'teaching.html', 'legaltech.html'];
+  var core = ['index.html', 'cv.html', 'publications.html', 'teaching.html', 'legaltech.html', 'impressum.html'];
   var labels = {
-    fr: {'index.html':'À propos','cv.html':'CV','publications.html':'Publications','teaching.html':'Enseignement','legaltech.html':'Legal Tech','notes/index.html':'Notes','stellungnahmen.html':'Prises de position'},
-    en: {'index.html':'About','cv.html':'CV','publications.html':'Publications','teaching.html':'Teaching','legaltech.html':'Legal Tech','notes/index.html':'Notes','stellungnahmen.html':'Consultations'}
+    fr: {'index.html':'À propos','cv.html':'CV','publications.html':'Publications','teaching.html':'Enseignement','legaltech.html':'Legal Tech','impressum.html':'Mentions légales et protection des données','notes/index.html':'Notes','stellungnahmen.html':'Prises de position'},
+    en: {'index.html':'About','cv.html':'CV','publications.html':'Publications','teaching.html':'Teaching','legaltech.html':'Legal Tech','impressum.html':'Legal notice & privacy','notes/index.html':'Notes','stellungnahmen.html':'Consultations'}
   };
-  document.querySelectorAll('.navbar a.nav-link').forEach(function (a) {
-    var target = a.href.indexOf(root) === 0 ? a.href.slice(root.length) : null;
+  document.querySelectorAll('.navbar a.nav-link, .nav-footer a.nav-link').forEach(function (a) {
+    var href = full(a);
+    var target = href.indexOf(root) === 0 ? href.slice(root.length) : null;
     if (target === null) return;
     var sw = a.getAttribute('data-lang') || (a.querySelector('.menu-text') || {}).textContent;
     if (sw === 'DE' || sw === 'FR' || sw === 'EN') {
@@ -30,11 +38,13 @@
     if (lang === 'de') return;
     if (core.indexOf(target) >= 0) a.href = root + lang + '/' + target;
     var t = labels[lang][target];
-    var span = a.querySelector('.menu-text');
+    var span = a.querySelector('.menu-text') || a.querySelector('p');
     if (t && span) span.textContent = t;
     if (core.indexOf(target) >= 0 && target === rel) a.classList.add('active');
   });
   var brand = document.querySelector('.navbar-brand');
   if (brand && lang !== 'de') brand.href = root + lang + '/index.html';
-})();
+}
+/* The footer comes after this script, so wait until the page is parsed. */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', langSwitch); else langSwitch();
 </script>

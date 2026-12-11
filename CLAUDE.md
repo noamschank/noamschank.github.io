@@ -8,9 +8,14 @@ keep it simple.
 ## Stack
 - Quarto website (`_quarto.yml`), built and deployed to GitHub Pages by
   `.github/workflows/publish.yml` on every push to main.
-- Design: serif body (Source Serif 4), light and dark theme
+- Design: serif body (Source Serif 4, self-hosted in `fonts/`, SIL OFL; no
+  Google Fonts request, and `$web-font-path: false` stops the Cosmo theme
+  from loading its own Google font), light and dark theme
   (`styles.scss`, `styles-dark.scss`), narrow text column, phone-first.
-  No cookies, no JavaScript frameworks. One exception the owner asked for
+  No cookies, no JavaScript frameworks.
+- `impressum.qmd` (+ fr/en): legal notice and privacy statement, linked
+  in the footer. If a new external service, embed, form or font is added,
+  update all three versions of that page in the same commit. One exception the owner asked for
   (2026-11-23): GoatCounter visit counter (`analytics.html`, included via
   `_quarto.yml`), cookieless, stats visible only to the owner at
   noamschank.goatcounter.com. No other tracking.
