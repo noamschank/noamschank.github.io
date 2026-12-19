@@ -40,6 +40,12 @@ keep it simple.
   notes, and never writes sandbox DOIs back. `notes/_metadata.yml` adds a
   citation box and Google Scholar meta tags to every note.
 - `website: draft-mode: gone` keeps `draft: true` notes off the site.
+- Link previews: `open-graph: true` with the portrait as image; page
+  descriptions come from `description:` in `_quarto.yml` (German) and
+  `fr/_metadata.yml`, `en/_metadata.yml`.
+- `hreflang.py` runs after rendering (post-render) and adds hreflang links
+  between the DE/FR/EN versions of the core pages. Add new trilingual pages
+  to its PAGES list.
 - `website: search: false`: no search bar (owner's choice, 2026-11-10).
 
 ## Status (2026-11-09)
@@ -48,7 +54,8 @@ keep it simple.
   hobbies, email and LinkedIn. Portrait in `images/portrait.jpg`, supplied
   by the owner for the site.
 - `noindex` removed at the owner's request; the site is meant to be found.
-- Tutorial listed as University of Fribourg, taught in German: unconfirmed.
+- Tutorial (HS 2026, University of Fribourg, in German) confirmed by the owner; it has ended.
+- Owner declined (2026-12-19): research-interests section, listing forthcoming articles, launching Notizen, a talks/videos section.
 - Notizen and Stellungnahmen are hidden (excluded in `project.render`,
   navbar entries commented out) until the owner has content for them.
 

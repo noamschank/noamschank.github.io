@@ -8,6 +8,7 @@ project:
     # lines below and the two "#" in front of the navbar entries.
     - "!notes/"
     - "!stellungnahmen.qmd"
+  post-render: python3 hreflang.py
   resources:
     - materialien/
     - CNAME
@@ -18,6 +19,8 @@ website:
   site-url: "https://noamschank.com"
   draft-mode: gone
   search: false
+  image: images/portrait.jpg
+  open-graph: true
   description: "Staatsrecht, Rechtstheorie und juristische Methodenlehre."
   navbar:
     collapse-below: lg
@@ -59,3 +62,6 @@ format:
     include-after-body:
       - lang.html
       - analytics.html
+
+# Default page description (link previews); fr/ and en/ override it in their _metadata.yml.
+description: "Staatsrecht, Rechtstheorie und juristische Methodenlehre."
