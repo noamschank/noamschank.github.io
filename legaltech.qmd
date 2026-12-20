@@ -8,9 +8,20 @@ Ein Add-on für Anki, mit dem man seine Karteikarten mit Claude lernen kann, auc
 
 Voraussetzungen: Anki ab Version 23.10 (auf dem Mac getestet; Windows und Linux experimentell, Rückmeldungen willkommen), die kostenlose App Tailscale und ein Claude-Abo mit eigenen Konnektoren.
 
-Alternativ gibt es eine Cloud-Version, bei der der Computer nicht eingeschaltet sein muss: Sie läuft auf einem kleinen Server bei Fly.io (etwa 1–2 Dollar im Monat) und synchronisiert über AnkiWeb. Die Einrichtung erfolgt einmalig über die Kommandozeile.
+Alternativ gibt es eine Cloud-Version, bei der der Computer nicht eingeschaltet sein muss: Sie läuft auf einem kleinen Server bei Fly.io (etwa 1–2 Dollar im Monat) und synchronisiert über einen eigenen Sync-Server statt über AnkiWeb. Die Einrichtung erfolgt einmalig über die Kommandozeile.
 
 - [Herunterladen](https://github.com/noamschank/anki-mcp/releases/latest) (Datei `claude_connector.ankiaddon`)
 - [Anleitung](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md) (Englisch)
 - [Quellcode auf GitHub](https://github.com/noamschank/anki-mcp)
 - [Anleitung Cloud-Version](https://github.com/noamschank/anki-mcp/blob/main/cloud/README.md) (Englisch)
+
+### Claude Connector für OneDrive
+
+Ein Connector, mit dem Claude auf Dateien in OneDrive zugreift, auch im Sprachchat auf dem Handy. Claude liest PDF-Dateien (eingescannte Seiten mittels Texterkennung auf Deutsch, Französisch und Englisch) sowie Word-, PowerPoint- und Excel-Dateien, ändert Word-Dokumente direkt oder als nachverfolgte Änderungen und fügt Kommentare ein. So lässt man sich unterwegs ein Urteil vorlesen oder überarbeitet eine Seminararbeit im Gespräch.
+
+Claude erhält nur Zugriff auf einen einzigen Ordner in OneDrive und fragt vor jeder Änderung nach. Löschen, verschieben oder überschreiben kann der Connector nicht; frühere Fassungen bleiben im Versionsverlauf von OneDrive erhalten.
+
+Voraussetzungen: ein privates Microsoft-Konto mit OneDrive, ein Claude-Abo mit eigenen Konnektoren und ein kleiner Server bei Fly.io (etwa 1–2 Dollar im Monat). Die Einrichtung erfolgt einmalig über die Kommandozeile und das Azure-Portal von Microsoft; ein Skript führt durch die Schritte.
+
+- [Anleitung](https://github.com/noamschank/onedrive-mcp#setup) (Englisch)
+- [Quellcode auf GitHub](https://github.com/noamschank/onedrive-mcp)

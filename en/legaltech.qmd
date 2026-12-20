@@ -9,9 +9,20 @@ An Anki add-on for studying your flashcards with Claude, including in voice chat
 
 Requirements: Anki 23.10 or newer (tested on Mac; Windows and Linux experimental, feedback welcome), the free Tailscale app and a Claude plan with custom connectors.
 
-There is also a cloud version that works while your computer is off: it runs on a small server at Fly.io (about $1–2 a month) and syncs through AnkiWeb. Setting it up takes a few commands in the terminal, once.
+There is also a cloud version that works while your computer is off: it runs on a small server at Fly.io (about $1–2 a month) and syncs through its own sync server instead of AnkiWeb. Setting it up takes a few commands in the terminal, once.
 
 - [Download](https://github.com/noamschank/anki-mcp/releases/latest) (file `claude_connector.ankiaddon`)
 - [Guide](https://github.com/noamschank/anki-mcp/blob/main/anki-addon/README.md)
 - [Source code on GitHub](https://github.com/noamschank/anki-mcp)
 - [Guide for the cloud version](https://github.com/noamschank/anki-mcp/blob/main/cloud/README.md)
+
+### Claude Connector for OneDrive
+
+A connector that lets Claude work with your OneDrive files, including in voice chat on your phone. Claude reads PDFs (scanned pages with text recognition in German, French and English) as well as Word, PowerPoint and Excel files, edits Word documents directly or as tracked changes, and adds comments. You can have a judgment read to you on the way, or revise a seminar paper by talking it through.
+
+Claude only gets access to a single folder in your OneDrive and asks before every change. The connector cannot delete, move or overwrite files; earlier versions stay in OneDrive's version history.
+
+Requirements: a private Microsoft account with OneDrive, a Claude plan with custom connectors and a small server at Fly.io (about $1–2 a month). Setting it up takes a few commands in the terminal and a few steps in Microsoft's Azure portal, once; a script guides you through.
+
+- [Guide](https://github.com/noamschank/onedrive-mcp#setup)
+- [Source code on GitHub](https://github.com/noamschank/onedrive-mcp)
