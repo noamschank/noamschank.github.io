@@ -10,7 +10,7 @@ Ich studiere Rechtswissenschaften in Freiburg, zweisprachig auf Deutsch und Fran
 
 Ich bin Hilfsassistent am Lehrstuhl Frei der Fernuniversität Brig und war im Herbstsemester 2026 Tutor für Verfassungsrecht (Grundrechte) an der Universität Freiburg. Zuvor arbeitete ich, noch als Gymnasiast, am Lehrstuhl Tschentscher der Universität Bern mit historischen Verfassungstexten. Seit 2021 schreibe ich Wikipedia-Artikel zum Staatsrecht und zur Verfassungsgeschichte. Seit 2024 fördert mich die Schweizerische Studienstiftung.
 
-Auf [Instagram](https://www.instagram.com/noam.schank/) spreche ich in kurzen englischen Videos über Recht, Geschichte und Politik.
+Auf [Instagram](https://www.instagram.com/noam.schank/){data-goatcounter-click="instagram-bio"} spreche ich in kurzen englischen Videos über Recht, Geschichte und Politik.
 
 ### Freizeit
 
@@ -20,7 +20,7 @@ Lesen, Kampfsport (Kickboxen, Muay Thai), Wandern
 
 E-Mail: [schank.noam@gmail.com](mailto:schank.noam@gmail.com)\
 LinkedIn: [noam-schank](https://www.linkedin.com/in/noam-schank-9a3b19434/)\
-Instagram: [noam.schank](https://www.instagram.com/noam.schank/)\
+Instagram: [noam.schank](https://www.instagram.com/noam.schank/){data-goatcounter-click="instagram-contact"}\
 ORCID: [0009-0002-5812-2126](https://orcid.org/0009-0002-5812-2126)
 :::
 
