@@ -16,7 +16,7 @@ title: "Lebenslauf"
 
 ```{=html}
 <ul class="rows">
-<li><div class="when">2024–2027</div><div class="what">Bachelor of Law, Universität Freiburg<span>Zusätze «Europarecht» und «Bilingue»</span></div></li>
+<li><div class="when">2024–2027</div><div class="what">Bachelor of Law, Universität Freiburg<span>Zusätze »Europarecht« und »Bilingue«</span></div></li>
 <li><div class="when">2025–2027</div><div class="what">Zusatzfach Volkswirtschaftslehre (40 ECTS)<span>Schwerpunkt Finanzwissenschaft</span></div></li>
 <li><div class="when">2023–2024</div><div class="what">Begabtenförderung, Universität Bern<span>Verfassungsgeschichte und Rechtsphilosophie</span></div></li>
 </ul>
