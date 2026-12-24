@@ -7,8 +7,8 @@ lang: en
 
 ```{=html}
 <ul class="rows">
-<li><div class="when">from Jan. 2027</div><div class="what">Internship, Lenz &amp; Staehelin</div></li>
-<li><div class="when">since Sept. 2025</div><div class="what">Student research assistant, Chair Frei, distance university, Brig<span>Research and draft publications; case solutions and exams</span></div></li>
+<li><div class="when">Jan.–Feb. 2027</div><div class="what">Internship, Lenz &amp; Staehelin</div></li>
+<li><div class="when">Sept. 2025–Dec. 2026</div><div class="what">Student research assistant, Chair Frei, distance university, Brig<span>Research and draft publications; case solutions and exams</span></div></li>
 <li><div class="when">Autumn 2026</div><div class="what">Tutor in constitutional law (fundamental rights), University of Fribourg</div></li>
 <li><div class="when">Feb.–Sept. 2024</div><div class="what">Student research assistant, Chair Tschentscher, University of Bern<span>Research on historical constitutions</span></div></li>
 </ul>
