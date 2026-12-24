@@ -18,7 +18,8 @@ keep it simple.
   update all three versions of that page in the same commit. One exception the owner asked for
   (2026-11-23): GoatCounter visit counter (`analytics.html`, included via
   `_quarto.yml`), cookieless, stats visible only to the owner at
-  noamschank.goatcounter.com. No other tracking.
+  noamschank.goatcounter.com. It also counts clicks on outgoing links, files and
+  the email address (owner's request, 2026-12-24). No other tracking.
 - Notes in `notes/*.qmd` appear automatically on the Notizen page, newest
   first, with an RSS feed. Template: `notes/_template.md`.
 - Languages: German at the root, French in `fr/`, English in `en/` (pages: index,

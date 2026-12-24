@@ -1,3 +1,23 @@
 <!-- GoatCounter: privacy-friendly visit counter. No cookies, no personal data.
      Statistics only visible to the owner at https://noamschank.goatcounter.com -->
+<script>
+/* Count clicks on links to other websites, on files and on the email address.
+   A link that already has its own data-goatcounter-click name keeps it.
+   Links between pages of this site are not counted: the page view already is. */
+function labelLinks() {
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    if (a.dataset.goatcounterClick) return;
+    var name = '';
+    if (a.protocol === 'mailto:') name = 'email';
+    else if (/^https?:$/.test(a.protocol)) {
+      if (a.hostname !== location.hostname) name = 'link: ' + a.hostname.replace(/^www\./, '') + a.pathname.replace(/\/$/, '') + a.hash;
+      else if (/\.(pdf|docx?|pptx?|xlsx?|zip)$/i.test(a.pathname)) name = 'file: ' + a.pathname.split('/').pop();
+    }
+    if (name) a.dataset.goatcounterClick = name;
+  });
+  /* If the counter loaded first, let it pick up the new names. */
+  if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', labelLinks); else labelLinks();
+</script>
 <script data-goatcounter="https://noamschank.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
